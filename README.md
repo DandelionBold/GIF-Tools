@@ -328,7 +328,7 @@ MIT — see [`LICENSE`](LICENSE).
 
 - 🐛 [Report a bug](https://github.com/DandelionBold/GIF-Tools/issues)
 - 💡 [Request a feature](https://github.com/DandelionBold/GIF-Tools/issues)
-- 📧 [Contact us](mailto:kamalnadykamal@gmail.com)
+- 📧 [Contact us](mailto:me@kamalnady.com)
 
 ---
 
